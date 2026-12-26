@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="kusanagi"
+version="1.0.0"
+displayName="Kusanagi Sword"
+authors="Codex"
+description='''Sasuke Kusanagi sword item. Minecraft Forge 1.20.1.'''
+[[dependencies.kusanagi]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.kusanagi]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
